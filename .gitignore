@@ -1,0 +1,65 @@
+# ModelSim/Questa
+work/
+transcript
+modelsim.ini
+*.wlf
+*.vstf
+
+# VCS
+csrc/
+simv
+simv.daidir
+ucli.key
+*.vpd
+
+# Vivado
+*.xpr
+*.runs/
+*.sim/
+.Xil/
+*.rpt
+*.xml
+*.html
+hog.log
+
+# Verilog simulation outputs
+*.vcd
+*.vvp
+*.o
+*.so
+
+# General IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+*.sublime-workspace
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.jou
+
+# Compiler outputs
+*.o
+*.a
+*.so
+*.dylib
